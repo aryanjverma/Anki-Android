@@ -451,5 +451,15 @@ opening the system text to speech settings fails">Failed to open text to speech 
     <string name="set_due_date_date_range">Date range</string>
 
     <string comment="Shown when retrying a running action" name="already_in_progress">Already in progress</string>
+
+    <!-- MCAT fork: concept-aware readiness screen -->
+    <string name="mcat_readiness">MCAT readiness</string>
+    <string name="mcat_readiness_title">MCAT prediction &amp; scores</string>
+    <string name="mcat_readiness_heading">Readiness — projected MCAT score</string>
+    <string name="mcat_memory_heading">Memory (fact recall)</string>
+    <string name="mcat_ntr_heading">Need-to-Review (NTR) by concept</string>
+    <string name="mcat_no_projection">No projection yet</string>
+    <string name="mcat_no_score">No score yet</string>
+    <string name="mcat_ntr_explanation">NTR = topic weight × weakness. Weakness blends how much you forget on cards (1 − recall) with how often you missed the concept on your ingested practice tests, weighted by how much evidence each side has. Higher NTR = reviewed sooner. NTR does not feed the Memory score above; it only orders review.</string>
 </resources>
 

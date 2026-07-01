@@ -17,6 +17,10 @@
             android:id="@+id/nav_stats"
             android:icon="@drawable/ic_bar_chart_black"
             android:title="@string/statistics"/>
+        <item
+            android:id="@+id/nav_mcat_readiness"
+            android:icon="@drawable/ic_lightbulb_stars"
+            android:title="@string/mcat_readiness"/>
     </group>
     <group  android:id="@+id/group2">
         <item
