@@ -342,6 +342,14 @@
             android:configChanges="keyboardHidden|orientation|screenSize"
             />
 
+        <activity
+            android:name=".mcat.MctReadinessActivity"
+            android:label="@string/mcat_readiness"
+            android:exported="false"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:parentActivityName=".DeckPicker"
+            />
+
         <!-- The activity that shows up when the user selects a more-info button in the OS permission settings for AnkiDroid
              The more-info button only shows up in the OS settings at or above API 31
              See https://developer.android.com/training/permissions/explaining-access#privacy-dashboard -->

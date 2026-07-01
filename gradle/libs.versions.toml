@@ -70,6 +70,12 @@ androidxWebkit = "1.15.0"
 # https://developer.android.com/jetpack/androidx/releases/work
 androidxWork = "2.11.2"
 # https://github.com/ankidroid/Anki-Android-Backend/
+# NOTE (MCAT fork): the concept-aware readiness screen (com.ichi2.anki.mcat) calls
+# backend.conceptMastery(...) and uses the generated anki.concepts.* proto classes.
+# Those exist only in a backend AAR built from the aryanjverma/Anki-Android-Backend
+# fork (branch claude/anki-android-fork-sync-hpu58h), whose `anki` submodule now
+# points at the MCAT fork's concepts service. After publishing that AAR, bump this
+# version to it. Until then the mcat screen will not resolve those symbols.
 ankiBackend = '0.1.64-anki25.09.2'
 autoService = "1.1.1"
 autoServiceAnnotations = "1.1.1"
